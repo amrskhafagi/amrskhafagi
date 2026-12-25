@@ -53,12 +53,14 @@ I don't stop at "here's a chart." Every dashboard I build answers a specific bus
 
 | Project | Tool | What it answers |
 |---|---|---|
-| [Egypt Used Cars Market Analysis](https://amrskhafagi.vercel.app/projects/6a9f13c5e7432dad334a58f6) | Power BI | Pricing, mileage, brands, and trends across the Egyptian used-car market |
+| [Egypt Used Cars Market Analysis](https://amrskhafagi.vercel.app/projects/6a9f13c5e7432dad334a58f6) | Power BI | Pricing, mileage, brands, and trends across the Egyptian used-car market · [LinkedIn post](https://lnkd.in/p/eq75q-a5) |
 | [Sales Analytics Executive Dashboard](https://amrskhafagi.vercel.app/projects/6a9f172987361eb9b0db2153) | Power BI | Sales & order performance across years, territories, and product categories |
 | [EV Insights Dashboard](https://amrskhafagi.vercel.app/projects/6a9f19182479c7861f3f9138) | Power BI | EV market growth, pricing, and manufacturer performance by region |
 | [Sales Performance Dashboard 2025](https://amrskhafagi.vercel.app/projects/6a9f19ab2479c7861f3f9139) | Excel | Sales, profit margin, and product/regional performance for 2025 |
 | [Sales & Revenue Performance Dashboard](https://amrskhafagi.vercel.app/projects/6a9f1a6a2479c7861f3f913a) | Excel | Revenue, customers, orders, returns, and discounts |
 | [Bike Sales Analysis Dashboard](https://amrskhafagi.vercel.app/projects/6a9f1ae42479c7861f3f913b) | Excel | Revenue, profit margin, and customer segments across countries |
+| [Country Development Analysis](https://github.com/amrskhafagi/Country-Development-Analytics-PowerBI) | Power BI | Country-level economic, health, population, and trade indicators · [LinkedIn post](https://lnkd.in/p/eJu7V49W) |
+
 
 ---
 
