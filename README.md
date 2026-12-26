@@ -6,6 +6,7 @@
 
 I take messy, real-world data and turn it into dashboards people actually use to make decisions — not slides that get opened once and forgotten.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-12C9B7?style=for-the-badge&logo=vercel&logoColor=white)](https://amrskhafagi.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amrskhafagi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amrsaberkhafagy)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/3mr_s3ber)
