@@ -62,10 +62,7 @@ I don't stop at "here's a chart." Every dashboard I build answers a specific bus
 | [Amazon Products Analytics](https://github.com/amrskhafagi/Amazon-Products-Analytics-PowerBI) | Power BI | Ratings, review volume, category performance, and how deep discounts go · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-dataanalysis-ugcPost-7504519153194725378-Yr8z/) |
 | [Electronics Sales Analytics](https://github.com/amrskhafagi/Electronics-Sales-Analytics-PowerBI) | Power BI | Revenue, profit, discounts, and category/region performance for an electronics retailer · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-businessintelligence-ugcPost-7512127060903903232-93I_/) |
 | [Egypt Used Cars Market Analysis](https://github.com/amrskhafagi/Egypt-Used-Cars-Market-PowerBI) | Power BI | Pricing, mileage, brands, and trends across the Egyptian used-car market · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalysis-dataanalytics-ugcPost-7502295415661395968-m3AP/) |
-| EV Insights Dashboard | Power BI | EV market growth, pricing, and manufacturer performance by region |
-| Sales Performance Dashboard 2025 | Excel | Sales, profit margin, and product/regional performance for 2025 |
 | Sales & Revenue Performance Dashboard | Excel | Revenue, customers, orders, returns, and discounts: 2.30M in sales, 180K returned, 297K given away in discounts, New York the top city · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_dataanalysis-exceldashboard-dashboarddesign-share-7349844267575533569-097S/) |
-| Bike Sales Analysis Dashboard | Excel | Revenue, profit margin, and customer segments across countries |
 | Sales Analytics Executive Dashboard | Power BI | Sales and order performance across 2011 to 2014: 1,465 orders and 34.15M in total amount, concentrated in Bikes and in Canada and Northwest · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-dataanalyst-ugcPost-7495792215215042560-Mrn5/) |
 
 
