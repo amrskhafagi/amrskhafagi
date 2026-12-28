@@ -54,13 +54,19 @@ I don't stop at "here's a chart." Every dashboard I build answers a specific bus
 
 | Project | Tool | What it answers |
 |---|---|---|
-| [Egypt Used Cars Market Analysis](https://amrskhafagi.vercel.app/projects/6a9f13c5e7432dad334a58f6) | Power BI | Pricing, mileage, brands, and trends across the Egyptian used-car market · [LinkedIn post](https://lnkd.in/p/eq75q-a5) |
-| [Sales Analytics Executive Dashboard](https://amrskhafagi.vercel.app/projects/6a9f172987361eb9b0db2153) | Power BI | Sales & order performance across years, territories, and product categories |
-| [EV Insights Dashboard](https://amrskhafagi.vercel.app/projects/6a9f19182479c7861f3f9138) | Power BI | EV market growth, pricing, and manufacturer performance by region |
-| [Sales Performance Dashboard 2025](https://amrskhafagi.vercel.app/projects/6a9f19ab2479c7861f3f9139) | Excel | Sales, profit margin, and product/regional performance for 2025 |
-| [Sales & Revenue Performance Dashboard](https://amrskhafagi.vercel.app/projects/6a9f1a6a2479c7861f3f913a) | Excel | Revenue, customers, orders, returns, and discounts |
-| [Bike Sales Analysis Dashboard](https://amrskhafagi.vercel.app/projects/6a9f1ae42479c7861f3f913b) | Excel | Revenue, profit margin, and customer segments across countries |
-| [Country Development Analysis](https://github.com/amrskhafagi/Country-Development-Analytics-PowerBI) | Power BI | Country-level economic, health, population, and trade indicators · [LinkedIn post](https://lnkd.in/p/eJu7V49W) |
+| [Medication Safety — FAERS Safety Analytics](https://github.com/amrskhafagi/FAERS-Pharmacovigilance-Analysis) | Power BI · Python | Which of 500,554 FDA adverse-event reports are serious, and which drugs, manufacturers and countries carry the signal · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_depi-digitalegyptpioneers-mcit-ugcPost-7537906983375405056-AFvs/) |
+| [Superstore Sales Analysis](https://github.com/amrskhafagi/Superstore-Sales-Analysis) | Python | Where discounting erases margin, which products lose money, and when the year peaks · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_synenttechnologies-datascience-dataanalytics-ugcPost-7543029229479706624-MNAu/) |
+| [Netflix Catalogue EDA](https://github.com/amrskhafagi/Netflix-Catalogue-EDA) | Python | What the catalogue is made of, and how its mix of films and series changed year by year |
+| [Loan Approval Model](https://github.com/amrskhafagi/Loan-Approval-Model) | Python | Which loan applications get approved, and what actually drives the decision |
+| [Country Development Analysis](https://github.com/amrskhafagi/Country-Development-Analytics-PowerBI) | Power BI | Country-level economic, health, population, and trade indicators · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-depi-ugcPost-7517215922982473728-x0-E/) |
+| [Amazon Products Analytics](https://github.com/amrskhafagi/Amazon-Products-Analytics-PowerBI) | Power BI | Ratings, review volume, category performance, and how deep discounts go · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-dataanalysis-ugcPost-7504519153194725378-Yr8z/) |
+| [Electronics Sales Analytics](https://github.com/amrskhafagi/Electronics-Sales-Analytics-PowerBI) | Power BI | Revenue, profit, discounts, and category/region performance for an electronics retailer · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-businessintelligence-ugcPost-7512127060903903232-93I_/) |
+| [Egypt Used Cars Market Analysis](https://github.com/amrskhafagi/Egypt-Used-Cars-Market-PowerBI) | Power BI | Pricing, mileage, brands, and trends across the Egyptian used-car market · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalysis-dataanalytics-ugcPost-7502295415661395968-m3AP/) |
+| EV Insights Dashboard | Power BI | EV market growth, pricing, and manufacturer performance by region |
+| Sales Performance Dashboard 2025 | Excel | Sales, profit margin, and product/regional performance for 2025 |
+| Sales & Revenue Performance Dashboard | Excel | Revenue, customers, orders, returns, and discounts |
+| Bike Sales Analysis Dashboard | Excel | Revenue, profit margin, and customer segments across countries |
+| Sales Analytics Executive Dashboard | Power BI | Sales and order performance across 2011 to 2014: 1,465 orders and 34.15M in total amount, concentrated in Bikes and in Canada and Northwest · [LinkedIn post](https://www.linkedin.com/posts/amrsaberkhafagy_powerbi-dataanalytics-dataanalyst-ugcPost-7495792215215042560-Mrn5/) |
 
 
 ---
